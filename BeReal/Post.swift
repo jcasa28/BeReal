@@ -22,13 +22,24 @@ struct Post: ParseObject, Identifiable {
 
     // Local-only image, not saved to Parse
     var localImage: UIImage?
+    
+    var location: ParseGeoPoint?
+    var createdAtClient: Date?
+    var comments : [Comment]?
+        
+    
 
     // Empty initializer
     init() {}
 
     // Exclude localImage from Parse encoding/decoding
     private enum CodingKeys: String, CodingKey {
-        case objectId, createdAt, updatedAt, ACL, originalData, caption, image, user
+        case objectId, createdAt, updatedAt, ACL, originalData, caption, image, user, location, createdAtClient, comments
         // localImage is intentionally excluded
+    }
+}
+extension Post {
+    var displayUsername: String {
+        return user?.username ?? "User"
     }
 }

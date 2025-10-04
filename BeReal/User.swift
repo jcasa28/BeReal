@@ -23,14 +23,10 @@ struct User: ParseUser {
     var username: String?
     var email: String?
     var password: String?
-
-
-    init() {}
     
-    init(username: String?, email: String?, password: String?) {
-        self.username = username
-        self.email = email
-        self.password = password
-    }
+    var lastPostedDate: Date?
+
+
+ 
 }
 

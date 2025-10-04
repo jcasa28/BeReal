@@ -33,9 +33,22 @@
 		8B3A96E92E84EE5B00BDB2D5 /* BeRealUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BeRealUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		8B5F4FC62E8B834F00EC1D86 /* Exceptions for "BeReal" folder in "BeReal" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 8B3A96CE2E84EE5A00BDB2D5 /* BeReal */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		8B3A96D12E84EE5A00BDB2D5 /* BeReal */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8B5F4FC62E8B834F00EC1D86 /* Exceptions for "BeReal" folder in "BeReal" target */,
+			);
 			path = BeReal;
 			sourceTree = "<group>";
 		};
@@ -417,6 +430,9 @@
 				DEVELOPMENT_TEAM = NFFJGVF36Y;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BeReal/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera to take photos for posts.\nWe need access to your camera to take photos for posts.\nWe need access to your camera to take photos for posts.\nWe need access to your camera to take photos for posts.\nWe need access to your camera for posts.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to your photo library📚";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -446,6 +462,9 @@
 				DEVELOPMENT_TEAM = NFFJGVF36Y;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BeReal/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera to take photos for posts.\nWe need access to your camera to take photos for posts.\nWe need access to your camera to take photos for posts.\nWe need access to your camera to take photos for posts.\nWe need access to your camera for posts.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to your photo library📚";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

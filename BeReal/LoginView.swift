@@ -24,9 +24,6 @@ struct LoginView: View {
                     .padding()
                 Spacer()
                 
-                Text("Login")
-                    .font(.title2)
-                
                 TextField("Username", text: $username)
                     .frame(width: 300, height: 30)
                     .padding()
