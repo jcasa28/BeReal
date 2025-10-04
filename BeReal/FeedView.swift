@@ -76,7 +76,7 @@ struct FeedView: View {
                 // Update userLastPostDate if needed
                 if let currentUser = User.current,
                    let lastPostDate = posts
-//                    .filter({ $0.user?.objectId == currentUser.objectId })
+                    .filter({ $0.user?.objectId == currentUser.objectId })
                     .compactMap({ $0.createdAt })
                     .max() {
                     userLastPostDate = lastPostDate
@@ -274,7 +274,7 @@ struct PostView: View {
             HStack{
             // Username display at top of post
 //                if let postUser = post.user {
-                Text(post.displayUsername)
+                Text(post.user?.username ?? "User")
                         .font(.headline)
                         .fontWeight(.bold)
                         .frame(maxWidth: .infinity, alignment: .leading)
